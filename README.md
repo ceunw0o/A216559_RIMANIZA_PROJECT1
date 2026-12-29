@@ -1,43 +1,122 @@
-# A216559_RIMANIZA_PROJECT1 (Mood Tracker App)
+# MyMood — Project 1
 
-An Android application built with **Kotlin** and **Jetpack Compose** for the **TK2323/TM2213 Mobile Programming** course. This app enables users to log, track, and analyze their daily moods through a clean, modern, and intuitive mobile interface.
+**SDG 3: Good Health and Well-being**
 
-## Overview
+MyMood is an Android mood-tracking application designed to encourage emotional awareness and daily reflection. It provides an interactive, multi-screen experience for recording moods, emotions, daily habits and personal journal entries.
 
-Project 1 builds upon the core concepts learned in Lab 1 through Lab 4, integrating UI design, user interaction, Material Design theming, and multi-screen navigation into a functional mood-tracking application. Users can register an account, log their daily emotional state, review past entries on a calendar, and visualize mood patterns over time.
+## Student Information
 
-## Features
+| Item | Details |
+|---|---|
+| Student | Nur Hadirah binti Khairi Affendi |
+| Matric Number | A216559 |
+| Instructor | Dr. Rimaniza |
+| Course | TM2213 — Mobile Application Programming |
+| Assignment | Project 1 |
 
-- **User Authentication:** Sign up (`SignUpScreen`) and log in (`LoginScreen`) screens to manage individual user accounts (`UserAccount`).
-- **Home Dashboard:** View, browse, and manage recent mood entries (`HomeScreen`).
-- **Add & View Entries:** Create new mood logs (`AddEntryScreen`) and inspect full details of past entries (`EntryDetailsScreen`).
-- **Calendar View:** Browse and track mood history organized by date (`CalendarScreen`).
-- **Mood Statistics:** Visual summaries and breakdowns of recorded moods (`StatsScreen`).
-- **More & Settings:** Additional app options and navigation (`MoreScreen`).
-- **State Management:** Powered by `MoodViewModel` following the MVVM architecture to handle application data and UI state cleanly.
+## Problem Statement
 
-## Tech Stack
+Students and other individuals may experience everyday stress and find it difficult to recognize patterns in their emotions. MyMood provides a simple, accessible space to record feelings, reflect on daily experiences and visualize mood history. It supports SDG 3 by encouraging mental wellbeing and healthy self-awareness.
 
-- **Language:** Kotlin
-- **UI Framework:** Jetpack Compose (Material Design)
-- **Architecture:** MVVM (Model-View-ViewModel)
-- **Build System:** Gradle (9.6.0)
-- **IDE:** Android Studio
+## Main Features
+
+- **Registration and login:** Register a demonstration account, validate inputs and log in.
+- **Mood tracking:** Select one of five mood levels and record emotions, sleep, food habits and journal notes.
+- **Mood entry management:** Create, view, edit and delete mood entries.
+- **Dashboard:** Personalized greeting, mood selection, mood entries and supportive reminders.
+- **Mood statistics:** View total entries, most frequent mood, mood distribution and history.
+- **Calendar:** Browse mood records by date.
+- **Settings:** View account information, toggle dark mode and log out.
+
+## Application Screens
+
+| No. | Screen |
+|---|---|
+| 1 | Login |
+| 2 | Sign Up |
+| 3 | Home / Entries |
+| 4 | Add Entry |
+| 5 | Mood Statistics |
+| 6 | Calendar |
+| 7 | Entry Details |
+| 8 | More / Settings |
+
+## Technology Stack
+
+- Kotlin
+- Jetpack Compose
+- Material Design 3
+- Navigation Compose
+- Android ViewModel and Compose state
+- Android Studio and Gradle
 
 ## Project Structure
 
 ```text
 app/src/main/java/com/example/a216559_rimaniza_project1/
-├── ui/theme/               # Color, Theme, and Typography configurations
-├── AddEntryScreen.kt       # Screen for creating new mood entries
-├── CalendarScreen.kt       # Calendar view of logged moods
-├── EntryDetailsScreen.kt   # Detailed view for a selected entry
-├── HomeScreen.kt           # Main dashboard screen
-├── LoginScreen.kt          # User login interface
-├── MainActivity.kt         # Entry point and navigation setup
-├── MoodEntry.kt            # Data model for mood entries
-├── MoodViewModel.kt        # ViewModel managing app state and logic
-├── MoreScreen.kt           # Additional options screen
-├── SignUpScreen.kt         # User registration interface
-├── StatsScreen.kt          # Mood statistics and analytics
-└── UserAccount.kt          # Data model for user accounts
+├── MainActivity.kt
+├── MoodViewModel.kt
+├── MoodEntry.kt
+├── UserAccount.kt
+├── LoginScreen.kt
+├── SignUpScreen.kt
+├── HomeScreen.kt
+├── AddEntryScreen.kt
+├── StatsScreen.kt
+├── CalendarScreen.kt
+├── EntryDetailsScreen.kt
+├── MoreScreen.kt
+└── ui/theme/
+```
+
+The Compose screens share application state through `MoodViewModel`, while Navigation Compose manages transitions between screens.
+
+## Setup and Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/ceunw0o/A216559_RIMANIZA_PROJECT1.git
+   ```
+
+2. Open the project folder in Android Studio.
+3. Install the Android SDK required by the Gradle configuration (compile/target SDK 37 in the submitted source; minimum SDK 24).
+4. Sync the project with Gradle and allow dependencies to download.
+5. Select an Android emulator or physical Android device.
+6. Click **Run** and create a demonstration account.
+
+No external API or Firebase configuration is required for Project 1.
+
+## How to Use
+
+1. Sign up and log in.
+2. Select a mood on the Home screen.
+3. Fill in emotions, sleep, food and journal notes.
+4. Save the entry.
+5. Browse records through the Calendar or Statistics screen.
+6. Open an entry to view, edit or delete it.
+
+## Video Demonstration (VSR)
+
+[Watch Project 1 VSR on YouTube](https://youtu.be/PQJLBty8pzE)
+
+## Learning Outcomes
+
+- Built interactive interfaces with Jetpack Compose and Material 3.
+- Implemented multi-screen navigation.
+- Managed shared state using ViewModel.
+- Developed create, read, update and delete functionality for mood records.
+- Applied consistent design and usability principles to an SDG-focused application.
+
+## Limitations and Future Development
+
+Project 1 stores its demonstration account and mood entries in ViewModel memory rather than a persistent database. Data may be lost when the application process is terminated. Some settings are prototype options rather than complete integrations. Project 2 extends this foundation with Room Database, Firebase Firestore, external REST APIs and hardware sensors.
+
+MyMood is a student wellbeing project and is not intended to diagnose or treat mental health conditions.
+
+## References
+
+- [Android Developers — Jetpack Compose](https://developer.android.com/compose)
+- [Android Developers — Navigation](https://developer.android.com/guide/navigation)
+- [Android Developers — ViewModel](https://developer.android.com/topic/libraries/architecture/viewmodel)
+- [United Nations — SDG 3](https://sdgs.un.org/goals/goal3)
